@@ -36,5 +36,15 @@ async function post<T>(path: string, body: unknown): Promise<T> {
 export const login = (identifier: string, password: string) =>
   post<AuthResponse>('/api/auth/login', { identifier, password })
 
+export type RegisterData = {
+  fullName: string
+  email: string | null
+  phone: string | null
+  password: string
+}
+
+export const register = (data: RegisterData) =>
+  post<User>('/api/auth/register', data)
+
 export const logout = (refreshToken: string) =>
   post<void>('/api/auth/logout', { refreshToken })

@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { login, logout, type AuthResponse } from './api'
+import RegisterForm from './RegisterForm'
 
 export default function App() {
   const [identifier, setIdentifier] = useState('')
@@ -7,10 +8,19 @@ export default function App() {
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
   const [session, setSession] = useState<AuthResponse | null>(null)
+  const [view, setView] = useState<'login' | 'register'>('login')
+  const [notice, setNotice] = useState('')
+
+  function showView(next: 'login' | 'register') {
+    setError('')
+    setNotice('')
+    setView(next)
+  }
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault()
     setError('')
+    setNotice('')
     setLoading(true)
     try {
       setSession(await login(identifier, password))
@@ -43,9 +53,23 @@ export default function App() {
     )
   }
 
+  if (view === 'register') {
+    return (
+      <RegisterForm
+        onShowLogin={() => showView('login')}
+        onRegistered={(id) => {
+          showView('login')
+          setIdentifier(id)
+          setNotice('Račun je kreiran. Sada se možete prijaviti.')
+        }}
+      />
+    )
+  }
+
   return (
     <main className="card">
       <h1>Prijava</h1>
+      {notice && <p className="notice">{notice}</p>}
       <form onSubmit={handleSubmit}>
         <label>
           Email ili telefon
@@ -71,6 +95,10 @@ export default function App() {
           {loading ? 'Prijava…' : 'Prijavi se'}
         </button>
       </form>
+      <p className="switch">
+        Nemate račun?{' '}
+        <button type="button" className="link" onClick={() => showView('register')}>Registrirajte se.</button>
+      </p>
     </main>
   )
 }
