@@ -1,5 +1,11 @@
+
+// Što je novo: nakon prijave više se ne prikazuje samo "Uspješno ste prijavljeni", nego
+// {@link Dashboard} s modulima aplikacije. Sesija (tokeni) sada živi u api.ts (zbog
+// automatskog osvježavanja tokena), a ovdje ostaje samo da znamo JE LI korisnik prijavljen
+// i tko je. Prijava i registracija rade isto kao prije.
 import { useState, type FormEvent } from 'react'
-import { login, logout, type AuthResponse } from './api'
+import { login, logout, type User } from './api'
+import Dashboard from './Dashboard'
 import RegisterForm from './RegisterForm'
 
 export default function App() {
@@ -7,7 +13,7 @@ export default function App() {
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
-  const [session, setSession] = useState<AuthResponse | null>(null)
+  const [user, setUser] = useState<User | null>(null)
   const [view, setView] = useState<'login' | 'register'>('login')
   const [notice, setNotice] = useState('')
 
@@ -23,7 +29,8 @@ export default function App() {
     setNotice('')
     setLoading(true)
     try {
-      setSession(await login(identifier, password))
+      const session = await login(identifier, password)
+      setUser(session.user)
       setPassword('')
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Prijava nije uspjela.')
@@ -33,24 +40,12 @@ export default function App() {
   }
 
   async function handleLogout() {
-    if (session) await logout(session.refreshToken).catch(() => {})
-    setSession(null)
+    await logout()
+    setUser(null)
   }
 
-  if (session) {
-    const { user } = session
-    return (
-      <main className="card">
-        <h1>Dobrodošli, {user.fullName}!</h1>
-        <p>Uspješno ste prijavljeni.</p>
-        <dl>
-          {user.email && (<><dt>Email</dt><dd>{user.email}</dd></>)}
-          {user.phone && (<><dt>Telefon</dt><dd>{user.phone}</dd></>)}
-          <dt>Token vrijedi</dt><dd>{Math.round(session.expiresIn / 60)} min</dd>
-        </dl>
-        <button onClick={handleLogout}>Odjava</button>
-      </main>
-    )
+  if (user) {
+    return <Dashboard user={user} onLogout={() => void handleLogout()} />
   }
 
   if (view === 'register') {
