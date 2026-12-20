@@ -1,5 +1,5 @@
-// Tipovi koji zrcale JSON odgovore backenda (moduli: grupe/troškovi, salda/obavijesti,
-// podjela). Držimo ih na jednom mjestu da se promjena API-ja ispravlja samo ovdje.
+// Tipovi koji zrcale JSON odgovore backenda (moduli: grupe/troškovi - Dev 3, salda/obavijesti - Dev 4,
+// podjela - Dev 2). Držimo ih na jednom mjestu da se promjena API-ja ispravlja samo ovdje.
 
 export type SplitMode = 'EQUAL' | 'RATIO' | 'EXACT'
 export type ExpenseStatus = 'DRAFT' | 'CONFIRMED' | 'SETTLED'

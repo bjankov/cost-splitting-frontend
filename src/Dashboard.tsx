@@ -1,4 +1,4 @@
-// Glavni ekran nakon prijave: zaglavlje s korisnikom i kartice
+// Glavni ekran nakon prijave (Developer 1 - Auth/UI): zaglavlje s korisnikom i kartice
 // po modulima. Svaka kartica je zasebna komponenta jednog developera, pa se timski radi bez sudara:
 //   Grupe i troškovi -> GroupsPanel (Dev 3), uz salda (Dev 4)
 //   Kalkulator       -> SplitCalculator (Dev 2)

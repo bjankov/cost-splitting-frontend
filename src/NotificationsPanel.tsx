@@ -1,4 +1,4 @@
-// In-app obavijesti. Čita GET /api/notifications; obavijesti
+// In-app obavijesti (Developer 4 - Obavijesti/UI). Čita GET /api/notifications; obavijesti
 // nastaju na backendu kad Observer (NotificationObserver) uhvati događaj o trošku, a Abstract
 // Factory (IN_APP tvornica) ih spremi u bazu. Osvježavanje je ručno ("Osvježi") namjerno:
 // jednostavno i bez WebSocket/polling složenosti; može se nadograditi kasnije.

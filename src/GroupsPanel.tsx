@@ -1,4 +1,4 @@
-// Popis grupa i stvaranje nove. Klik na grupu otvara GroupDetail.
+// Popis grupa i stvaranje nove (Developer 3 - Grupe/UI). Klik na grupu otvara GroupDetail.
 // Podaci: GET /api/groups, POST /api/groups.
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import { authed } from './api'

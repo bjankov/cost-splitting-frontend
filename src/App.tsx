@@ -1,4 +1,5 @@
-
+// IZMJENA POSTOJEĆE DATOTEKE (Developer 1 - Auth/UI): zamijeni cijeli sadržaj.
+//
 // Što je novo: nakon prijave više se ne prikazuje samo "Uspješno ste prijavljeni", nego
 // {@link Dashboard} s modulima aplikacije. Sesija (tokeni) sada živi u api.ts (zbog
 // automatskog osvježavanja tokena), a ovdje ostaje samo da znamo JE LI korisnik prijavljen
