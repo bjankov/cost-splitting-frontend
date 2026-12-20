@@ -1,4 +1,4 @@
-// Salda grupe. Jedan poziv GET /api/groups/{id}/settlement vraća
+// Salda grupe (Developer 4 - Salda/UI). Jedan poziv GET /api/groups/{id}/settlement vraća
 // sve što treba (salda + predložene uplate): to je SettlementFacade na backendu.
 // "version" se povećava kad se troškovi promijene, pa se ekran sam osvježi.
 // Predznak salda: pozitivno = grupa duguje toj osobi, negativno = osoba duguje grupi.

@@ -1,4 +1,4 @@
-// Prikaz jednog troška.
+// Prikaz jednog troška (Developer 3 - Troškovi/UI).
 //  - BillTree je REKURZIVAN: isti kod crta kategoriju i stavku (Composite obrazac na backendu).
 //  - Gumbi ovise o statusu (State obrazac): skica -> "Potvrdi", potvrđen -> "Podmiri";
 //    "Ponovi" (Prototype) postoji uvijek. Backend ionako provjerava dopuštene prijelaze (409),

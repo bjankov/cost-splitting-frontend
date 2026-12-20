@@ -1,4 +1,5 @@
-
+// IZMJENA POSTOJEĆE DATOTEKE (Developer 1 - Auth): zamijeni cijeli sadržaj.
+//
 // Što je novo:
 //  1. Sesija (access + refresh token) čuva se OVDJE, a ne samo u React stanju, pa svi pozivi
 //     znaju koji token poslati bez prosljeđivanja kroz sve komponente.

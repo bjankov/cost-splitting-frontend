@@ -1,4 +1,4 @@
-// Kalkulator podjele. Poziva POST /api/split/calculate i tako
+// Kalkulator podjele (Developer 2 - Split/UI). Poziva POST /api/split/calculate i tako
 // pokazuje cijeli backend lanac: Builder -> Decorator (audit) -> SplitEngine -> Strategy.
 // Ne sprema ništa; služi za isprobavanje načina podjele (EQUAL, RATIO, EXACT).
 import { useState, type FormEvent } from 'react'

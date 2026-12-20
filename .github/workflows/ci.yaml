@@ -1,0 +1,72 @@
+# CI/CD pipeline frontenda (projektni zadatak: "uključite pokretanje testova u sklopu CI/CD pipelinea").
+#
+# Što radi na svaki push i pull request:
+#   1. npm ci            - čista instalacija točno prema package-lock.json
+#   2. npm run lint      - statička analiza (oxlint)
+#   3. npm run test:coverage - SVI unit i integracijski testovi + pokrivenost.
+#                          Ako pokrivenost (naredbe/grananja/funkcije/linije) padne ispod 80 %,
+#                          korak pada, pa pipeline pada i spajanje se blokira.
+#   4. npm run build     - provjera da se aplikacija može izgraditi (tsc + vite)
+#   5. objavljuje HTML izvještaj pokrivenosti i JUnit XML kao artefakte te sažetak u pregledu rada
+#
+# HTML izvještaj za obranu: Actions -> odabrani run -> Artifacts -> "frontend-coverage-html" -> index.html
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit i integracijski testovi s pokrivenošću (prag 80 %)
+        run: npm run test:coverage
+
+      - name: Build
+        run: npm run build
+
+      # Sažetak pokrivenosti vidljiv na stranici pokretanja, bez otvaranja artefakata.
+      - name: Sažetak pokrivenosti
+        if: always()
+        run: |
+          node -e "
+          const fs = require('fs');
+          if (!fs.existsSync('coverage/coverage-summary.json')) process.exit(0);
+          const t = JSON.parse(fs.readFileSync('coverage/coverage-summary.json', 'utf8')).total;
+          const row = (n, m) => '| ' + n + ' | ' + m.pct + ' % | ' + m.covered + ' / ' + m.total + ' |';
+          console.log(['## Pokrivenost frontenda', '', '| Metrika | Pokrivenost | Pokriveno / ukupno |', '|---|---|---|',
+            row('Naredbe', t.statements), row('Grananja', t.branches), row('Funkcije (metode)', t.functions), row('Linije', t.lines)].join('\n'));
+          " >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Objavi HTML izvještaj pokrivenosti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-coverage-html
+          path: coverage/
+          if-no-files-found: ignore
+
+      - name: Objavi JUnit izvještaj testova
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-test-report
+          path: reports/
+          if-no-files-found: ignore

@@ -1,4 +1,4 @@
-// Obrazac za novi trošak. Šalje POST /api/groups/{id}/expenses.
+// Obrazac za novi trošak (Developer 3 - Troškovi/UI). Šalje POST /api/groups/{id}/expenses.
 // Stavke s istom "kategorijom" backend slaže u Composite stablo (račun -> kategorija -> stavka).
 // Sudionici: kod EQUAL se označe koga se dijeli (prazno = svi); kod RATIO/EXACT za svakoga
 // unesemo težinu odnosno iznos. Pogrešne unose (npr. EXACT zbroj) backend odbija već pri izradi

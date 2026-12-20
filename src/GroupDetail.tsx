@@ -1,4 +1,4 @@
-// Jedna grupa: članovi, dodavanje člana (samo vlasnik), troškovi
+// Jedna grupa (Developer 3 - Troškovi/UI): članovi, dodavanje člana (samo vlasnik), troškovi
 // i salda (SettlementPanel, Developer 4). Akcije nad troškom (potvrdi / podmiri / ponovi) mapiraju
 // se na State i Prototype obrasce na backendu; koje su gumbe vidljive ovisi o statusu troška.
 import { useCallback, useEffect, useState, type FormEvent } from 'react'

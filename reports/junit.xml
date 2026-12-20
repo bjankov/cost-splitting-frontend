@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="117" failures="0" errors="0" time="33.6159744">
+    <testsuite name="src/App.test.tsx" timestamp="2026-12-20T10:45:19.579Z" hostname="DESKTOP-GVJIKE7" tests="7" failures="0" errors="0" skipped="0" time="2.8185703">
+        <testcase classname="src/App.test.tsx" name="App &gt; uspješna prijava prikazuje Dashboard" time="0.9110658">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App &gt; neuspjela prijava prikazuje poruku greške" time="0.426179">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App &gt; greška koja nije Error daje zadanu poruku" time="0.4070138">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App &gt; odjava poziva logout i vraća na prijavu" time="0.4208022">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App &gt; prebacuje između prijave i registracije" time="0.1108076">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App &gt; nakon registracije vraća na prijavu s predpopunjenim identifikatorom i porukom" time="0.096251">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App &gt; tijekom prijave gumb je onemogućen" time="0.4406943">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/Dashboard.test.tsx" timestamp="2026-12-20T10:45:19.586Z" hostname="DESKTOP-GVJIKE7" tests="3" failures="0" errors="0" skipped="0" time="0.6074729">
+        <testcase classname="src/Dashboard.test.tsx" name="Dashboard &gt; prikazuje pozdrav i panel grupa kao zadani, uz ID korisnika" time="0.3431124">
+        </testcase>
+        <testcase classname="src/Dashboard.test.tsx" name="Dashboard &gt; prebacuje panele klikom na kartice" time="0.1748464">
+        </testcase>
+        <testcase classname="src/Dashboard.test.tsx" name="Dashboard &gt; gumb Odjava poziva onLogout" time="0.0840016">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/ExpenseCard.test.tsx" timestamp="2026-12-20T10:45:19.588Z" hostname="DESKTOP-GVJIKE7" tests="11" failures="0" errors="0" skipped="0" time="1.0621354">
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; prikazuje opis, platitelja, status i cijelo stablo računa (kategorije i stavke)" time="0.250462">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; skica nudi &quot;Potvrdi&quot; i &quot;Ponovi&quot;, ali ne &quot;Podmiri&quot;" time="0.2370122">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; potvrđen trošak nudi &quot;Podmiri&quot; i prikazuje podjelu s imenima (nepoznat = ?)" time="0.0370575">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; podmiren trošak ima samo &quot;Ponovi&quot;" time="0.0232158">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; nepoznat platitelj se prikazuje kao &quot;?&quot;" time="0.0239004">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; &quot;Potvrdi&quot; šalje POST na pravi URL i osvježava roditelja" time="0.1215298">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; &quot;Podmiri&quot; šalje POST na pravi URL i osvježava roditelja" time="0.0561496">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; &quot;Ponovi&quot; šalje POST na pravi URL i osvježava roditelja" time="0.0637712">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; greška poslužitelja (npr. 409 nedopušten prijelaz) prikazuje se korisniku" time="0.0988283">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; greška koja nije Error daje zadanu poruku" time="0.0881611">
+        </testcase>
+        <testcase classname="src/ExpenseCard.test.tsx" name="ExpenseCard &gt; tijekom zahtjeva gumbi su onemogućeni" time="0.0559017">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/ExpenseForm.test.tsx" timestamp="2026-12-20T10:45:19.594Z" hostname="DESKTOP-GVJIKE7" tests="10" failures="0" errors="0" skipped="0" time="4.6229409">
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; EQUAL: šalje stavke u centima i sve članove s vrijednošću 0, pa javlja roditelju" time="1.1169309">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; neispravan iznos stavke daje poruku s nazivom i ne šalje" time="0.3071742">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; bez označenog sudionika daje poruku" time="0.4806006">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; ponovno označavanje sudionika vraća ga u podjelu" time="0.5049175">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; RATIO: prikazuje polja za težine i šalje ih kao brojeve (nenumeričko = 0)" time="0.5875925">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; EXACT: pretvara iznose u cente" time="0.578583">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; dodaje i uklanja stavke; zadnju nije moguće ukloniti" time="0.1159497">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; greška poslužitelja prikazuje poruku, a roditelj nije obaviješten (Error i ne-Error)" time="0.4779787">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; tijekom spremanja gumb prikazuje &quot;Spremanje…&quot; i onemogućen je" time="0.393526">
+        </testcase>
+        <testcase classname="src/ExpenseForm.test.tsx" name="ExpenseForm &gt; &quot;Odustani&quot; poziva onCancel" time="0.0425663">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/GroupDetail.test.tsx" timestamp="2026-12-20T10:45:19.598Z" hostname="DESKTOP-GVJIKE7" tests="10" failures="0" errors="0" skipped="0" time="1.4954791">
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; učitava grupu i troškove te prikazuje naziv, članove i trošak s imenom platitelja" time="0.3732474">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; tijekom učitavanja prikazuje poruku, a &quot;Natrag&quot; radi" time="0.1143486">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; greška učitavanja prikazuje poruku (Error i ne-Error)" time="0.0210021">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; ne-Error greška učitavanja daje zadanu poruku" time="0.0275334">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; bez troškova prikazuje poruku" time="0.0313266">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; vlasnik vidi formu za dodavanje člana, ostali ne" time="0.0305383">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; vlasnik dodaje člana po emailu i popis se osvježava" time="0.3836689">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; greška pri dodavanju člana prikazuje poruku (Error i ne-Error)" time="0.2276095">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; &quot;Novi trošak&quot; otvara formu, &quot;Odustani&quot; je zatvara, a spremanje ponovno učitava i diže version" time="0.1709867">
+        </testcase>
+        <testcase classname="src/GroupDetail.test.tsx" name="GroupDetail &gt; promjena troška ili podmirenje osvježava podatke i diže version" time="0.1097953">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/GroupsPanel.test.tsx" timestamp="2026-12-20T10:45:19.602Z" hostname="DESKTOP-GVJIKE7" tests="7" failures="0" errors="0" skipped="0" time="1.1263701">
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; prikazuje grupe korisnika" time="0.1695858">
+        </testcase>
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; bez grupa prikazuje poticaj za kreiranje" time="0.0313869">
+        </testcase>
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; greška učitavanja prikazuje poruku (Error i ne-Error)" time="0.0325708">
+        </testcase>
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; ne-Error greška učitavanja daje zadanu poruku" time="0.0351609">
+        </testcase>
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; kreiranje grupe šalje naziv, osvježava popis i otvara detalje nove grupe" time="0.4874567">
+        </testcase>
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; greška pri kreiranju prikazuje poruku (Error i ne-Error)" time="0.2039094">
+        </testcase>
+        <testcase classname="src/GroupsPanel.test.tsx" name="GroupsPanel &gt; &quot;Otvori&quot; prikazuje detalje, a &quot;Natrag&quot; vraća na popis" time="0.1613315">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/NotificationsPanel.test.tsx" timestamp="2026-12-20T10:45:19.605Z" hostname="DESKTOP-GVJIKE7" tests="8" failures="0" errors="0" skipped="0" time="0.9013253">
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; prikazuje učitavanje, pa obavijesti; nepročitana ima gumb, pročitana nema" time="0.4227471">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; prazan popis prikazuje poruku" time="0.0295509">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; greška učitavanja prikazuje poruku (Error i ne-Error)" time="0.0306327">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; greška koja nije Error daje zadanu poruku" time="0.031728">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; &quot;Pročitano&quot; šalje zahtjev i označava obavijest bez ponovnog učitavanja" time="0.127944">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; greška pri označavanju prikazuje poruku" time="0.0998336">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; greška koja nije Error pri označavanju daje zadanu poruku" time="0.0870636">
+        </testcase>
+        <testcase classname="src/NotificationsPanel.test.tsx" name="NotificationsPanel &gt; &quot;Osvježi&quot; ponovno dohvaća popis" time="0.0659868">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/RegisterForm.test.tsx" timestamp="2026-12-20T10:45:19.609Z" hostname="DESKTOP-GVJIKE7" tests="8" failures="0" errors="0" skipped="0" time="6.0289175">
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; traži email ili telefon" time="1.0763082">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; javlja da se lozinke ne podudaraju" time="0.7951961">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; šalje podatke s obrezanim emailom i null telefonom, pa javlja roditelju identifikator" time="0.7960039">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; registracija samo telefonom javlja telefon kao identifikator" time="0.7683878">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; prikazuje poruku greške poslužitelja i ne javlja roditelju" time="0.8187528">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; za grešku koja nije Error prikazuje zadanu poruku" time="0.8051512">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; tijekom slanja onemogućuje gumb i mijenja tekst" time="0.8898585">
+        </testcase>
+        <testcase classname="src/RegisterForm.test.tsx" name="RegisterForm &gt; link &quot;Prijavite se.&quot; poziva onShowLogin" time="0.0737841">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/SettlementPanel.test.tsx" timestamp="2026-12-20T10:45:19.612Z" hostname="DESKTOP-GVJIKE7" tests="7" failures="0" errors="0" skipped="0" time="0.8277356">
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; prikazuje salda (pozitivno/negativno/nula) i predložene uplate" time="0.418403">
+        </testcase>
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; bez uplata prikazuje poruku i nema gumba za podmirenje" time="0.0229015">
+        </testcase>
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; greška učitavanja prikazuje poruku (Error i ne-Error)" time="0.0339468">
+        </testcase>
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; ne-Error greška učitavanja daje zadanu poruku" time="0.0275526">
+        </testcase>
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; &quot;Označi sve kao podmireno&quot; šalje zahtjev i javlja roditelju" time="0.1097372">
+        </testcase>
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; greška pri podmirenju prikazuje poruku (Error i ne-Error)" time="0.1733249">
+        </testcase>
+        <testcase classname="src/SettlementPanel.test.tsx" name="SettlementPanel &gt; promjena &quot;version&quot; ponovno dohvaća salda" time="0.0364391">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/SplitCalculator.test.tsx" timestamp="2026-12-20T10:45:19.614Z" hostname="DESKTOP-GVJIKE7" tests="8" failures="0" errors="0" skipped="0" time="2.1068348">
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; EQUAL: šalje iznos u centima i vrijednosti 0, a rezultat prikazuje po imenu" time="0.7455011">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; neispravan ukupni iznos daje poruku i ne zove poslužitelj" time="0.1846973">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; RATIO: prikazuje polja &quot;Težina&quot; i šalje težine kao brojeve" time="0.294954">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; EXACT: iznose pretvara u cente, a neispravan iznos u 0" time="0.267174">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; dodaje i uklanja sudionike; zadnjeg nije moguće ukloniti" time="0.139305">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; uređuje ime, a prazno ime u rezultatu prikazuje &quot;(bez imena)&quot;" time="0.1536855">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; prikazuje grešku poslužitelja (Error i ne-Error)" time="0.1859242">
+        </testcase>
+        <testcase classname="src/SplitCalculator.test.tsx" name="SplitCalculator &gt; sudionik kojeg nema u odgovoru dobiva iznos 0,00" time="0.1300601">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/api.test.ts" timestamp="2026-12-20T10:45:19.618Z" hostname="DESKTOP-GVJIKE7" tests="17" failures="0" errors="0" skipped="0" time="0.1543105">
+        <testcase classname="src/api.test.ts" name="login / register &gt; login ssprema sesiju i šalje JSON na /api/auth/login" time="0.0883444">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="login / register &gt; neuspjela prijava baca grešku s porukom poslužitelja" time="0.0065896">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="login / register &gt; poruke po poljima se spajaju u jednu" time="0.0040187">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="login / register &gt; odgovor koji nije JSON daje generičku poruku sa statusom" time="0.0033785">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="login / register &gt; JSON bez poruke daje generičku poruku sa statusom" time="0.0032848">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="login / register &gt; register vraća kreiranog korisnika" time="0.0027158">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; bez sesije baca grešku i ne zove mrežu" time="0.003978">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; GET šalje Bearer token bez Content-Type i vraća JSON" time="0.0042445">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; POST s tijelom šalje Content-Type i JSON" time="0.0039543">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; 204 vraća undefined" time="0.0034029">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; greška poslužitelja (npr. 403) baca poruku" time="0.0026087">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; na 401 jednom osvježi token i ponovi zahtjev s novim tokenom" time="0.0026761">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; ako osvježavanje ne uspije, sesija se briše i javlja se istek sesije" time="0.0025285">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="authed &gt; istodobni 401 odgovori dijele JEDAN refresh (refresh tokeni se rotiraju)" time="0.0069907">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="logout &gt; šalje zadnji refresh token i briše sesiju" time="0.0030387">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="logout &gt; bez sesije ne zove mrežu" time="0.0017429">
+        </testcase>
+        <testcase classname="src/api.test.ts" name="logout &gt; greška mreže pri odjavi se guta, a sesija je ipak obrisana" time="0.0045082">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/integration/auth.integration.test.tsx" timestamp="2026-12-20T10:45:19.625Z" hostname="DESKTOP-GVJIKE7" tests="5" failures="0" errors="0" skipped="0" time="4.2037646">
+        <testcase classname="src/integration/auth.integration.test.tsx" name="prijava i registracija (cijela aplikacija) &gt; registracija -&gt; prijava -&gt; dashboard -&gt; odjava" time="1.7430993">
+        </testcase>
+        <testcase classname="src/integration/auth.integration.test.tsx" name="prijava i registracija (cijela aplikacija) &gt; pogrešna lozinka prikazuje poruku backenda" time="0.4068545">
+        </testcase>
+        <testcase classname="src/integration/auth.integration.test.tsx" name="prijava i registracija (cijela aplikacija) &gt; registracija već postojećeg emaila prikazuje 409 poruku backenda" time="0.8113323">
+        </testcase>
+        <testcase classname="src/integration/auth.integration.test.tsx" name="prijava i registracija (cijela aplikacija) &gt; istekao access token se tiho obnavlja refreshom i radnja uspijeva" time="0.6710367">
+        </testcase>
+        <testcase classname="src/integration/auth.integration.test.tsx" name="prijava i registracija (cijela aplikacija) &gt; ako je i refresh token nevažeći, prikazuje se poruka o isteku sesije" time="0.5666202">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/integration/groups.integration.test.tsx" timestamp="2026-12-20T10:45:19.627Z" hostname="DESKTOP-GVJIKE7" tests="5" failures="0" errors="0" skipped="0" time="7.5798187">
+        <testcase classname="src/integration/groups.integration.test.tsx" name="korisnički put kroz cijelu aplikaciju &gt; grupa -&gt; član -&gt; trošak -&gt; potvrda -&gt; salda -&gt; kopija -&gt; podmirenje -&gt; obavijesti drugog korisnika" time="3.3276263">
+        </testcase>
+        <testcase classname="src/integration/groups.integration.test.tsx" name="korisnički put kroz cijelu aplikaciju &gt; član (ne vlasnik) vidi grupu i trošak, ali nema formu za dodavanje članova" time="0.5724534">
+        </testcase>
+        <testcase classname="src/integration/groups.integration.test.tsx" name="korisnički put kroz cijelu aplikaciju &gt; dodavanje nepostojećeg korisnika prikazuje 404 poruku backenda" time="0.9700603">
+        </testcase>
+        <testcase classname="src/integration/groups.integration.test.tsx" name="korisnički put kroz cijelu aplikaciju &gt; nedopušten prijelaz stanja (409) se prikazuje: trošak je u međuvremenu već potvrđen" time="1.9316898">
+        </testcase>
+        <testcase classname="src/integration/groups.integration.test.tsx" name="korisnički put kroz cijelu aplikaciju &gt; kalkulator podjele: iznos se dijeli na sudionike, a preostali cent ide prvome" time="0.7736265">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/money.test.ts" timestamp="2026-12-20T10:45:19.629Z" hostname="DESKTOP-GVJIKE7" tests="11" failures="0" errors="0" skipped="0" time="0.0802987">
+        <testcase classname="src/money.test.ts" name="formatCents &gt; prikazuje cente kao EUR s dvije decimale i zarezom" time="0.0681584">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="formatCents &gt; grupira tisućice" time="0.0010477">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="formatCents &gt; prikazuje negativne iznose" time="0.0015088">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; prihvaća zarez i točku kao decimalni separator" time="0.0008082">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; ignorira razmake i zaokružuje na cent" time="0.0006461">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; vraća null za neispravan unos &quot;&quot;" time="0.0005734">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; vraća null za neispravan unos &quot;   &quot;" time="0.0003281">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; vraća null za neispravan unos &quot;abc&quot;" time="0.0003207">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; vraća null za neispravan unos &quot;0&quot;" time="0.0004435">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; vraća null za neispravan unos &quot;-5&quot;" time="0.0005161">
+        </testcase>
+        <testcase classname="src/money.test.ts" name="parseEuroToCents &gt; vraća null za neispravan unos &quot;Infinity&quot;" time="0.000318">
+        </testcase>
+    </testsuite>
+</testsuites>
